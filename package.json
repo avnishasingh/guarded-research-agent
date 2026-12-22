@@ -1,0 +1,18 @@
+{
+  "name": "guarded-research-agent",
+  "version": "1.0.0",
+  "description": "Business research agent with 4 guardrails: step limit, allowed tools, cost cap and human approval",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:guardrails": "node scripts/test-guardrails.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "private": true,
+  "type": "module"
+}
