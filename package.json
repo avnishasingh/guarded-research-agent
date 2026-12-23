@@ -6,9 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "test:guardrails": "node scripts/test-guardrails.mjs"
+    "test:guardrails": "node scripts/test-guardrails.mjs",
+    "evaluate": "node evaluation/evaluate.mjs"
   },
   "dependencies": {
+    "exceljs": "^4.4.0",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
